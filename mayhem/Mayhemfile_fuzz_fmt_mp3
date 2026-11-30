@@ -1,0 +1,9 @@
+project: savantenvs/hashlink
+target: fuzz_fmt_mp3
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_fmt_mp3/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_fmt_mp3
+    libfuzzer: true

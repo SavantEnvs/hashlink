@@ -1,0 +1,10 @@
+project: savantenvs/hashlink
+target: hl_jit
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hl_jit/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/hl_jit @@
+    afl: true
+    timeout: 10

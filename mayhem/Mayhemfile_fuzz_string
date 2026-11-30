@@ -1,0 +1,9 @@
+project: savantenvs/hashlink
+target: fuzz_string
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_string/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_string
+    libfuzzer: true

@@ -1,0 +1,10 @@
+project: savantenvs/hashlink
+target: hl_hot_reload
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hl_hot_reload/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/hl --hot-reload @@
+    afl: true
+    timeout: 10
